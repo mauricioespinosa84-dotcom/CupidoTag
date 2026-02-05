@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cupidotag",
+  "version": "${version}",
+  "name": "CupidoTag",
+  "description": "Escondite - By zhHolyWhite",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/cupidotag/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "white.cupidotag.client.CupidoTagClient"
+    ],
+    "main": [
+      "white.cupidotag.CupidoTag"
+    ]
+  },
+  "mixins": [
+    "cupidotag.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

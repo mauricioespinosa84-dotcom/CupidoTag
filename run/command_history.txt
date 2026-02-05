@@ -1,0 +1,20 @@
+/cupidotag give cupid_bow
+/cupidotag start
+/cupidotag zone
+/cupidotag zone -3 -61 5
+/cupidotag zone -3 -61 5 -3 -61 5
+/cupidotag status
+/cupidotag start
+/cupidotag add Player704
+/cupidotag start
+/cupidotag stop
+/cupidotag start
+/cupidotag zone ~ ~ ~ ~ ~ ~
+/cupidotag start
+/cupidotag add Player90
+/cupidotag start
+/cupidotag add Player90
+/cupidotag zone ~ ~ ~ ~ ~ ~
+/cupidotag add Player90
+/cupidotag add Player685
+/cupidotag start
